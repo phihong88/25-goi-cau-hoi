@@ -1,0 +1,17 @@
+{
+  "name": "25 Gói Câu Hỏi – Tiếng Việt Lớp 4",
+  "short_name": "25 Gói Câu Hỏi",
+  "description": "Luyện tập 25 gói câu hỏi trắc nghiệm Tiếng Việt lớp 4",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef4ff",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
